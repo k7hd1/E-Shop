@@ -1,0 +1,661 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    font-family: system-ui;
+
+}
+
+body {
+    background-color: #fdfbf9;
+
+}
+
+:root {
+    --primary-color: rgb(255, 197, 22);
+    --second-color: rgb(250, 250, 250);
+}
+
+.space_mag {
+    margin: 0 50px;
+    margin-top: 1%;
+
+}
+
+header {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgb(255, 255, 255);
+
+}
+
+
+header nav {
+    display: flex;
+}
+
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+
+.logo {
+    display: flex;
+    gap: 60px;
+    justify-content: space-between;
+    padding: 20px 20px 0 20px;
+
+}
+
+.logo h3 {
+    font-size: 22px;
+}
+
+.logo h3 i {
+    margin-right: 4px;
+    color: var(--primary-color);
+}
+
+.search {
+    display: flex;
+    width: 50%;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.search input {
+    padding: 10px;
+    border-radius: 10px;
+    width: 40%;
+    outline: none;
+    border: 1px solid rgb(215, 213, 213);
+    background-color: var(--second-color);
+}
+
+.search input::placeholder {
+    color: rgba(121, 121, 121, 0.488);
+
+}
+
+.search button {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--primary-color);
+    color: rgb(255, 255, 255);
+}
+
+.nav {
+    padding: 15px 20px;
+    background-image: linear-gradient(50deg, rgba(11, 9, 37, 0.93), rgba(156, 156, 156, 0.988));
+}
+
+nav i {
+    margin-right: 10px;
+    color: rgb(255, 255, 255);
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+nav ul li a:hover {
+
+    color: var(--primary-color);
+}
+
+/* finish the header */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.wow_silder {
+    display: flex;
+    background-color: aquamarine;
+    width: 100%;
+    height: 350px;
+    flex-direction: column;
+
+    background-image: url("../home/img/woman-shop.jfif");
+    background-position: center;
+    background-attachment: fixed;
+
+    background-size: 100% 110%;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(40px);
+    background-color: aliceblue;
+    border-radius: 10px;
+    scroll-snap-type: none;
+    animation-name: chang;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+
+.over {
+    backdrop-filter: blur(2px);
+    background-color: aliceblue;
+    padding: 50px 40px;
+    background-color: rgba(0, 0, 0, 0.177);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+
+}
+
+.over span {
+    background-color: var(--primary-color);
+    padding: 5px 10px;
+    border-radius: 15px;
+    border: none;
+    width: fit-content;
+    font-size: 14px;
+    color: rgb(254, 255, 255);
+}
+
+.over h1 {
+    font-size: 45px;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    line-height: 48px;
+}
+
+.over p {
+    color: rgba(255, 255, 255, 0.819)
+}
+
+.over button {
+    width: fit-content;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: white;
+    background-color: var(--primary-color);
+    transition: 1s;
+}
+
+.over button:hover {
+    transform: rotate(360deg) scale3d(1.2, 1.2, 1.4);
+    background-color: rgb(240, 155, 9);
+
+}
+
+/* finish the wowsilder*/
+.categroy {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 15px;
+
+
+}
+.foryou h3,
+.categroy h3 {
+    font-size: 22px;
+}
+
+.foryou h3 i,
+.categroy h3 i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.categroy .contain_box {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    perspective: 800px;
+    flex-wrap: wrap;
+
+
+
+}
+
+.contain_box .card {
+    width: 220px;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 250px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+    filter: drop-shadow(2px 2px 6px rgb(245, 239, 223));
+    transition: 1s;
+
+}
+
+.contain_box .card:hover {
+    transform: scale3d(1.2, 1.2, 1.9);
+    z-index: 3;
+}
+
+.card .img {
+    margin-top: 5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.card img {
+
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+
+
+}
+
+.card p {
+
+    text-align: center;
+    font-size: 20px;
+    color: rgb(138, 136, 136)
+}
+
+/* finish the  categroy*/
+
+.foryou {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    /* background-color: blue; */
+    margin-bottom: 5%;
+}
+
+.foryou .continer_foryou {
+    display: grid;
+    /* background-color: aquamarine; */
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+    gap: 10px;
+    row-gap: 20px;
+
+
+
+}
+
+.continer_foryou .card_porduct {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    height: 500px;
+    justify-content: space-between;
+    flex-direction: column;
+    border-radius: 10px;
+    filter: drop-shadow(2px 2px 6px rgb(223, 223, 223));
+
+}
+
+.card_porduct .text {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+
+}
+
+.tex {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.tex p {
+    font-size: 22px;
+    font-weight: 600;
+
+
+}
+
+.tex span {
+    padding: 5px 20px;
+    border-radius: 15px;
+    background-color: var(--primary-color);
+    width: fit-content;
+    font-size: 14px;
+}
+
+.text .img2 {
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+}
+
+.img2 img {
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.num_price {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.num_price span {
+    font-size: 12px;
+}
+
+.num_price p {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.price i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.price i:hover {
+    transform: scale3d(1.2, 1.2, 1.6);
+}
+
+.price .num_price span del {
+    color: red;
+
+}
+
+/* finish the  Foryou*/
+.gaming {
+    display: flex;
+    width: 100%;
+    background-color: hsl(0, 0%, 100%);
+    margin-bottom: 5%;
+
+}
+
+.gaming_all {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+
+
+
+}
+
+.gaming_word {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: 60px;
+    gap: 20px;
+
+}
+
+.gaming_word h3 {
+    font-size: 30px;
+
+}
+
+.gaming_word p {
+    font-size: 25px;
+    color: darkgray;
+}
+
+.gaming_word a {
+    font-size: 25px;
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.gaming_photo {
+    width: 50%;
+
+
+}
+
+.gaming_photo img {
+    width: 100%;
+    height: 100%;
+}
+
+/* finish the  Gaming*/
+.footer_cont {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px 20px;
+    gap: 20px;
+    background-image: linear-gradient(50deg, rgba(11, 9, 37, 0.762));
+}
+
+.information {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.information ul {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.information ul label {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.information ul li {
+    display: flex;
+
+    list-style: none;
+}
+
+.information ul li a {
+    display: flex;
+    color: #c6c4c4;
+    gap: 5px;
+    text-decoration: none;
+
+}
+
+.end {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.end h4 {
+    display: flex;
+    color: white;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.end h4 i {
+
+    margin-right: 4px;
+    margin-top: 3px;
+    color: var(--primary-color);
+}
+
+.end p {
+    display: flex;
+    justify-content: center;
+    color: #c6c4c4;
+}
+
+
+
+@keyframes chang {
+
+    0% {
+        background-image: url("../home/img/ChatGPT\ Image\ 13\ يناير\ 2026،\ 10_57_09\ م.png");
+        background-size: cover;
+        background-position: center;
+        transform: rotate(0deg);
+    }
+
+    25% {
+        background-image: url("../home/img/eshop_image_1.png");
+
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    50% {
+        background-image: url("../home/img/eshop_image_2.png");
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    75% {
+
+        background-image: url("../home/img/eshop_image_3.png");
+
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    100% {
+        background-image: url("../home/img/eshop_image_4.png");
+        background-size: cover;
+        background-position: center;
+
+    }
+}
+@media (max-width: 900px) {
+    .foryou .continer_foryou {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 700px) {
+    .foryou .continer_foryou {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 500px) {
+    
+  header nav ul{
+  display:flex;
+  list-style: none;
+  gap: 10px; 
+  justify-content: space-between;
+
+}
+header{
+    padding: 10px 0px;
+}
+header .nav{
+    padding: 10px;
+    
+
+
+}
+header nav ul li a{
+    font-size: 12px;
+    
+}
+
+.nav i{
+    margin-right: 0px;
+    display: none;
+    color: rgb(255, 255, 255);
+ }
+
+
+     .space_mag{
+        margin: 0 10px;
+     }
+    .gaming_word {
+        width: 100%;
+        /* margin: 60px 0; */
+    }
+        .gaming_word{
+           margin: 0px;
+           padding: 20px;
+        }
+    .gaming{
+        margin-bottom:15%;
+    }
+    .gaming h3 {
+        font-size: 24px;
+    }
+    .gaming p{
+        font-size: 14px;
+    }
+    .gaming a {
+        font-size: 18px;
+    }
+    .gaming_photo {
+        display: none;
+    }
+    .information ul label {
+        font-size:16px
+    }
+    .information ul li a {
+        font-size: 12px;
+    }
+    
+.contain_box .card {
+    width: 45%;
+    transition: 1s;
+
+}
+
+.categroy .contain_box {
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    perspective: 800px;
+    flex-wrap: wrap;
+}
+.foryou .continer_foryou {
+        grid-template-columns: 90%;
+        justify-content: center;
+    }
+    .over h1 {
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    line-height: 40px;
+ 
+}
+  .logo h3 {
+    font-size:24px;
+}
+}

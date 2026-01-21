@@ -1,0 +1,359 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+    font-weight: 500;
+    text-transform: capitalize;
+
+
+
+}
+
+:root {
+
+    --primary-color: rgb(255, 197, 22);
+    --second-color: rgb(250, 250, 250);
+}
+
+
+body {
+    margin-top: 20px;
+    margin-right: 150px;
+    margin-left: 150px;
+    background-color: #fdfbf9;
+
+}
+
+header {
+    border-bottom: 1px solid var(--primary-color);
+    padding: 20px 0;
+    width: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+header .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: rgb(28, 28, 28);
+    text-align: center;
+
+
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.logo i {
+    margin-right: 10px;
+    color: var(--primary-color);
+
+}
+
+.logo span {
+    color: var(--primary-color);
+    font-size: 44px;
+}
+
+.login {
+    padding: 15px 30px;
+    border: none;
+    background-color: var(--primary-color);
+    outline: none;
+    border-radius: 10px;
+    color: rgb(28, 28, 28);
+    font-size: 16px;
+
+}
+
+
+/*finsth the header*/
+.contain {
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    justify-content: space-around;
+    margin-top: 4%;
+     gap: 20px;
+}
+
+h1 {
+    margin-top: 25px;
+    color: rgb(28, 28, 28);
+}
+
+h1 i {
+    color: var(--primary-color);
+}
+
+p {
+   font-size: 20px;
+    margin-top: 10px;
+    color: rgb(79, 79, 79);
+}
+
+.contain main {
+    width: 60%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+      flex: 0 1 700px ;
+}
+
+.contain aside {
+    width: 35%;
+}
+
+main form .text {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+main form .text .t_note {
+    width: 100%;
+     font-size: 15px;
+}
+
+main form .tobic input,
+main form .text .t_note input {
+    padding: 10px;
+    width: 95%;
+    border-radius: 10px;
+    outline: none;
+     font-size: 15px;
+    border: 1px solid rgb(248, 232, 214);
+}
+
+main form .tobic input {
+    width: 98%;
+     font-size:15px;
+}
+
+main form .tobic {
+font-size: 20px;
+    margin-top: 20px;
+
+}
+
+main form textarea {
+    width: 98%;
+    height: 200px;
+    border-radius: 20px;
+    border: 1px solid rgb(248, 232, 214);
+    outline: none;
+    padding: 20px;
+
+}
+
+main form label {
+     font-size: 20px;
+    margin-left: 5px;
+    margin-top: 10px;
+    display: inline-block;
+    /* color: rgb(58, 31, 17); */
+    color: var(--primary-color);
+}
+
+main form button {
+    margin-left: 25%;
+    margin-top: 20px;
+    width: 50%;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    background-color: var(--primary-color);
+    color: aliceblue;
+    border: none;
+    display: inline-block;
+}
+
+main form button:hover {
+    font-size: 16px;
+    background-color: rgb(255, 172, 39);
+}
+
+aside .location,
+aside .email,
+aside .number {
+    width: 100%;
+    display: flex;
+    margin-top: 10px;
+}
+
+aside .location i,
+aside .email i,
+aside .number i {
+    width: 50px;
+    padding: 20px 20px;
+    border-bottom: 1px solid var(--primary-color);
+
+    color: var(--primary-color);
+    font-size: 20px;
+    padding-left: 17px;
+    display: inline-block;
+}
+
+aside section {
+    margin: 10px 10px;
+}
+
+aside h2 {
+    text-align: center;
+
+}
+
+aside .information {
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+aside .information .icons {
+    display: flex;
+    font-size: 20px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+aside .image {
+    margin-top: 10px;
+    width: 100%;
+    height: 140px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+aside .image button {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    border: none;
+    color: aliceblue;
+    transition: 1s;
+
+
+}
+
+aside .image button i {
+    color: var(--primary-color);
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary-color);
+}
+@media (max-width: 768px) {
+
+    body {
+        margin: 10px;
+    }
+}
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+
+    .login {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    header .logo {
+        font-size: 28px;
+    }
+
+}
+@media (max-width: 768px) {
+
+    input,
+    textarea,
+    button {
+        font-size: 16px;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .contain {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .contain main,
+    .contain aside {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .contain {
+        flex-direction: column; 
+        padding: 10px;         
+        gap: 15px; 
+        /* height: 10px;     */
+    }
+    .contain main {
+        height:20px;
+    }
+    .contain main,
+    .contain aside {
+        width: 100%;            
+    }
+
+    main form button {
+        width: 100%;           
+        margin-left: 0; 
+    }
+
+    main form textarea {
+        height: 100px;
+    }
+
+    header .logo {
+        font-size: 28px;       
+    }
+
+    h1 {
+        font-size: 24px;       
+    }
+
+    .login {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    input, textarea, button {
+        font-size: 16px;    
+    }
+}
+@media (max-width:600px) {
+ body p {
+    font-size: 15px;
+ }
+ .contain main{
+      flex: 0 1 500px ;
+}
+   
+}

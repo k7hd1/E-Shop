@@ -1,0 +1,360 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    font-family: system-ui;
+
+}
+
+body {
+    background-color: #fdfbf9;
+    margin: 0px 70px;
+
+}
+
+:root {
+    --primary-color: rgb(255, 197, 22);
+    --second-color: rgb(250, 250, 250);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-bottom: 1px solid var(--primary-color);
+    padding: 20px 0;
+}
+
+header a {
+    text-decoration: none;
+}
+
+header .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: rgb(67, 67, 67);
+    text-align: center;
+
+
+}
+
+.logo i {
+    margin-right: 10px;
+    color: var(--primary-color);
+
+}
+
+.logo span {
+    color: var(--primary-color);
+    font-size: 44px;
+}
+
+.hh {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    /* margin-left: 100px; */
+    margin-right: 45%;
+}
+
+.hh a {
+    text-decoration: none;
+}
+
+
+
+
+
+
+.hh h1 {
+
+    color: var(--primary-color);
+
+}
+
+.hh p {
+
+    color: rgb(59, 59, 59);
+    margin-bottom: 20px;
+}
+
+
+/*finsh the header*/
+.continer {
+
+    width: 100%;
+    display: flex;
+    /* background-color: blue; */
+
+
+}
+
+aside {
+    width: 20%;
+    /* background-color: blueviolet; */
+}
+
+.input {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+}
+
+main {
+    width: 80%;
+    /* background-color: darkred; */
+}
+
+.foryou {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    /* margin-bottom: 5%; */
+}
+
+.continer_foryou {
+    display: grid;
+    /* background-color: aquamarine; */
+    grid-template-columns: repeat(4, calc(99%/4));
+    width: 100%;
+    gap: 10px;
+    row-gap: 20px;
+
+
+
+}
+
+.continer_foryou .card_porduct {
+    /* width: calc(99%/4); */
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    height: 420px;
+    justify-content: space-between;
+    flex-direction: column;
+    border-radius: 10px;
+    filter: drop-shadow(2px 2px 6px rgb(197, 197, 197));
+
+}
+
+.card_porduct .tex {
+    width: 100%;
+    height:320px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+
+}
+.tex1 p 
+{
+    font-size: 20px;
+}
+
+.tex .img2{
+    width: 100%;
+    height: 250px;
+}
+
+.img2 img{
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 10px;
+     border-top-right-radius: 10px;
+
+}
+
+.tex .tex1{
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ padding:0 10px;
+ 
+}
+
+.tex1 span {
+    
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    width: fit-content;
+    font-size: 14px;
+    padding: 5px 10px;
+    color: white;
+}
+
+
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    
+}
+
+.num_price {
+    display: flex;
+    flex-direction: column;
+}
+
+.num_price span {
+    font-size: 12px;
+}
+
+.num_price p {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.price i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.price i:hover {
+    transform: scale3d(1.2, 1.2, 1.6);
+}
+
+.price .num_price span del {
+    color: red;
+
+}
+
+.radio {
+
+    display: flex;
+    justify-content: start;
+    flex-direction: row;
+    gap: 10px;
+    margin: 5px;
+    color: rgb(59, 59, 59);
+}
+
+h3 {
+    display: flex;
+    gap: 20px;
+}
+@media(max-width:1200px){
+
+
+ body{
+    margin: 0 20px;
+ }   
+
+.foryou .continer_foryou{
+
+ grid-template-columns: repeat(3, calc(99%/3));
+}
+
+.card_porduct{
+
+   width: 100%; 
+}
+aside .input h3{
+    font-size: 16px;
+}
+ aside .input label{
+    font-size: 14px;
+ }
+}
+@media(max-width:950px)
+{
+    .foryou .continer_foryou{
+
+ grid-template-columns: repeat(2, calc(90%/2));
+justify-content: center;
+}
+
+.card_porduct{
+
+   width: 100%; 
+}
+}
+
+@media(max-width:750px)
+{
+
+    main{
+        width: 100%;
+    }
+.foryou .continer_foryou{
+
+ grid-template-columns: repeat(2, calc(90%/2));
+justify-content: center;
+width: 100%;
+
+}
+
+.foryou{
+    width: 100%;
+}
+
+.card_porduct{
+
+   width: 100%; 
+}  
+.continer{
+    width: 100%;
+}
+
+aside .input h3{
+    font-size: 12px;
+}
+ aside .input label{
+    font-size: 10px;
+ }
+.input{
+    display: none;
+    
+}
+aside{
+    width: 0%;
+}
+}
+@media(max-width:620px)
+{
+ .foryou .continer_foryou{
+
+ grid-template-columns: repeat(2, calc(100%/2));
+justify-content: center;
+width: 100%;
+
+}
+}
+
+@media(max-width:540px)
+{
+    .foryou .continer_foryou{
+
+ grid-template-columns: repeat(1, calc(70%/1));
+justify-content: center;
+width: 100%;
+
+}
+.hh{
+    margin: 0px;
+}
+}
+@media(max-width:450px)
+{
+    .foryou .continer_foryou{
+
+ grid-template-columns: repeat(1, calc(90%/1));
+justify-content: center;
+width: 100%;
+
+}
+}

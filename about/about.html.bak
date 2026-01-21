@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../about/about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>About</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h3> <i class="fab fa-shopify"></i>E-Shop</h3>
+            <div class="search">
+                <input type="search" name="u-search" placeholder="search for porduct and brands and more">
+                <button type="button">search</button>
+            </div>
+        </div>
+        <div class="nav">
+            <nav>
+                <i class="fas fa-align-justify"></i>
+                <ul>
+
+                    <li><a href="../home/index.html">all</a></li>
+                    <li><a href="../list/list.html">Today's Deals</a></li>
+                    <li><a href="../services/services.html">Customer Service</a></li>
+                    <li><a href="../account/account.html">Your Account</a></li>
+                    <li><a href="../about/about.html">About Us</a></li>
+                    <li><a href="../sign in/sign.html">login</a></li>
+                    <li><a href="../contact/contact.html">contact</a></li>
+                </ul>
+
+            </nav>
+        </div>
+    </header>
+    <div class="ccc">
+        <section class="img ">
+            <img src="../about/img/البنت.jpg" alt="girl">
+        </section>
+        <section>
+            <div class="service">
+                <div class="container">
+
+                    <h1>Welcome to E-Shop</h1>
+                    <p class="subtitel"> At E-Shop, we're passionate about bringing you the best online shoping
+                        experrience.
+                        Since our launch, we've been dedicated to offering a wide selection of high-quality products !
+                        unbeatable prices, ensuring that you find everything you need in one</p>
+                    <div class="cards">
+
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="icon"><i class="fa-solid fa-truck"></i></div>
+                                <h3>our mission</h3>
+                                <p>Our mission is simple: to make online
+                                    shopping easy, enjoyable and affordable
+                                    We aim to provide top-notch customer service
+                                    and a diverse range of products to meet
+                                    al your needs.</p>
+                            </div>
+                        </div>
+
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="icon"><i class="fa-solid fa-headset"></i></div>
+                                <h3>Why Shop With Us?</h3>
+                                <p>We pride ourselves on our exceptional
+                                    customer service, fast shipping, and
+                                    commitment to quality. With a user-friendly
+                                    platform and exclusive deals, we strive to
+                                    make your shopping experience seamless</p>
+                            </div>
+                        </div>
+
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="icon"><i class="fa-solid fa-user-shield"></i></div>
+                                <h3>What We Offer</h3>
+                                <p>From the latest electronics and trendy
+                                    fashion to home essentials and beauty
+                                    products. E-Shop offers a vast range of
+                                    items that cater to your diverse needs
+                                    and preferences.</p>
+                            </div>
+                        </div>
+
+
+
+
+                    </div>
+                </div>
+
+        </section>
+    </div>
+    <footer>
+        <div class="footer_cont">
+
+            <div class="information">
+                <ul>
+                    <label>Get to Know Us</label>
+                    <li><a href="#">Careers</a></li>
+                    <li> <a href="#">Blog</a></li>
+                    <li><a href="../about/">About E-Shop</a></li>
+                    <li> <a href="#">Investor Relations</a></li>
+                    <li> <a href="#">Devices</a></li>
+
+                </ul>
+                <ul>
+                    <label>Make Money with Us</label>
+                    <li><a href="#">Sell products on E-Shop</a></li>
+                    <li> <a href="#">Sell on E-Shop Business</a></li>
+                    <li><a href="#">Sell apps on E-Shop</a></li>
+                    <li> <a href="#">Become an Affillate</a></li>
+
+
+                </ul>
+                <ul>
+                    <label>Let Us Help You</label>
+                    <li><a href="../account/account.html">Your Account</a></li>
+                    <li> <a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policles</a></li>
+                    <li> <a href="#">Returns & Replacements</a></li>
+                    <li> <a href="#">Help</a></li>
+
+                </ul>
+
+            </div>
+            <hr>
+            <div class="end">
+                <h4><i class="fab fa-shopify"></i>E-shop</h4>
+                <p><i class="fa-regular fa-copyright"></i>2025-2026, E-shop.com, Inc.or its affilliates</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
